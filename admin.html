@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Panel Admin — UPTD Puskesmas Sidorejo</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2300685d'/%3E%3Cpath d='M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z' fill='%23fff'/%3E%3C/svg%3E">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')}catch(e){}</script>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<div id="login" class="login" hidden>
+  <form id="lf" class="card lcard" autocomplete="on">
+    <div class="logo" style="margin-bottom:.8rem">✚</div>
+    <h1 style="font-size:1.4rem">Panel Admin</h1><p class="mut">UPTD Puskesmas Sidorejo</p>
+    <div class="fg"><label for="em">Email</label><input id="em" type="email" autocomplete="username" required></div>
+    <div class="fg"><label for="pw">Kata sandi</label><input id="pw" type="password" autocomplete="current-password" required></div>
+    <p id="le" class="err" role="alert"></p>
+    <button class="btn" style="width:100%">Masuk</button>
+    <p class="mut" style="font-size:.8rem;margin-top:1rem">Hanya email yang terdaftar pada sheet <b>Admin_Users</b> yang dapat masuk.</p>
+  </form>
+</div>
+<div id="app" class="shell" hidden>
+  <aside class="side">
+    <div class="sbrand"><span class="logo">✚</span><div><b>Puskesmas</b><small>Panel Admin</small></div></div>
+    <nav id="anav"></nav>
+    <div class="sfoot"><span id="who"></span><div><button id="themeBtn" class="btn btn-o btn-sm">◐ Tema</button> <button id="out" class="btn btn-o btn-sm">Keluar</button></div><a href="index.html" target="_blank" rel="noopener">Lihat situs ↗</a></div>
+  </aside>
+  <main class="main"><header class="top"><h1 id="ttl">Dashboard</h1></header><section id="mod"></section></main>
+</div>
+<div id="ov" class="ov" hidden><div class="mbox" id="mb" role="dialog" aria-modal="true"></div></div>
+<div id="toast" class="toast" role="status"></div>
+<script src="js/config.js"></script>
+<script src="js/util.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
